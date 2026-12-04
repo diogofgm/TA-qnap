@@ -2,7 +2,8 @@
 
 ## System requirements
 - QES 2.0.0 or newer
-- Splunk 7.0 or newer
+- Splunk 9.0 through 10.7
+- CIM 4.x, 5.x, 6.x, 8.x
 
 ## Installation
 Install the add-on on:
