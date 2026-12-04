@@ -1,21 +1,30 @@
 name: AppInspect
 on:
+  workflow_dispatch:
   push:
     branches:
       - "main"
       - "develop"
     tags:
       - "v[0-9]+.[0-9]+.[0-9]+"
-    paths-ignore:
-      - '.github/**'
-      - "docs/**"
+    # paths-ignore cannot re-include a file. Keep docs-only and other
+    # .github pushes skipped, but run when this workflow itself changes.
+    # Tag pushes do not use path filters.
+    paths:
+      - "**"
+      - "!.github/**"
+      - "!docs/**"
+      - ".github/workflows/appinspect.yml"
   pull_request:
     branches:
       - "main"
       - "develop"
-    paths-ignore:
-      - '.github/**'
+    # Same exception so a pin bump of this file still runs AppInspect.
+    paths:
+      - "**"
+      - "!.github/**"
+      - ".github/workflows/appinspect.yml"
 
 jobs:
    build:
-     uses: diogofgm/splunk-appinspect-action/.github/workflows/splunk-appinspect-action.yaml@v0.0.4
+     uses: diogofgm/splunk-appinspect-action/.github/workflows/splunk-appinspect-action.yaml@v0.0.5
