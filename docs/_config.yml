@@ -1,0 +1,34 @@
+title: QNAP Add-on for Splunk
+description: Field extractions and CIM compliance for QNAP QES syslog.
+url: https://diogofgm.github.io
+baseurl: /TA-qnap
+remote_theme: just-the-docs/just-the-docs
+logo: "assets/images/appIcon_2x.png"
+
+aux_links:
+  GitHub:
+    - https://github.com/diogofgm/TA-qnap
+  Splunkbase:
+    - https://splunkbase.splunk.com/app/4632/
+
+search_enabled: true
+last_edit_timestamp: true
+last_edit_time_format: "%b %e %Y at %I:%M %p"
+
+
+callouts_level: quiet # or loud
+callouts:
+  highlight:
+    color: yellow
+  important:
+    title: Important
+    color: blue
+  new:
+    title: New
+    color: green
+  note:
+    title: Note
+    color: purple
+  warning:
+    title: Warning
+    color: red
