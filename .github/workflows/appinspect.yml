@@ -27,4 +27,4 @@ on:
 
 jobs:
    build:
-     uses: diogofgm/splunk-appinspect-action/.github/workflows/splunk-appinspect-action.yaml@v0.0.5
+     uses: diogofgm/splunk-appinspect-action/.github/workflows/splunk-appinspect-action.yaml@v0.0.6
